@@ -1,5 +1,5 @@
 {
-  "name": "alexa-skill-teste",
+  "name": "alexa-skill-frases-desmotivacionais",
   "version": "1.0.0",
   "main": "index.js",
   "engines": {
