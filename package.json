@@ -1,0 +1,13 @@
+{
+  "name": "FrasesDesmotivacionais",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-express-adapter": "^2.14.0",
+    "express": "^4.18.2"
+  }
+}
