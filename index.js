@@ -92,11 +92,13 @@ const skill = Alexa.SkillBuilders.custom()
   .addErrorHandlers(ErrorHandler)
   .create();
 
-const adapter = new ExpressAdapter(skill, true, true);
+//const adapter = new ExpressAdapter(skill, true, true);
+const adapter = new ExpressAdapter(skill, false, false);
 
 app.post('/', adapter.getRequestHandlers());
 
 app.get('/', (req, res) => {
+    console.log('> get');
   res.send('Servidor Frases Desmotivacionais online!');
 });
 
